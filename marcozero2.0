@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Marco Zero do Recife</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .galeria {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Marco Zero do Recife</h1>
+</header>
+
+<section>
+    <h2>Sobre o Marco Zero</h2>
+    <p>
+        O Marco Zero é o ponto inicial das medições oficiais de distâncias rodoviárias de Pernambuco.
+        Localizado na Praça Rio Branco, no bairro do Recife Antigo, é um dos locais mais visitados da cidade.
+    </p>
+</section>
+
+<section>
+    <h2>Galeria de Imagens</h2>
+    <div class="galeria">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoEhCQc4Omu9-PFjTp4GO5jaeGaUwk__fBUsRq41xYyNGvVHlkvMVHqwwQ3RCbAPxvxUobqSWsQfQlwDjKXFmLv6sZR5V6tzirdWstiecNHz99FjeahvY8_TkPFyDYAGoS-EzsB=s680-w680-h510" alt="Marco Zero Recife">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepEfNVuGF8Zn7Dat-lFTWBAK4m0R6j9_VB3v2CA0llbRtiR0izorJIjFkymqqHseZ8NL5B4X_bKRpF486iU_1vw_bfpGdWVxCbeRt-TC9n-AiHx3nxNENYf0n9dxfeXqYKMzkcF=s680-w680-h510" alt="Praça Rio Branco">
+        <img src="https://t4.ftcdn.net/jpg/05/15/08/73/360_F_515087389_kjWEPvmhIUUII2POmPYtfwIxEHkP4hCC.jpg" alt="Recife Antigo">
+        <p>As imagens acima mostram o Marco Zero, a Praça Rio Branco e o bairro do Recife Antigo, respectivamente.</p>
+        Centro de Artesanato de Pernambuco: é considerado um dos maiores centros de artesanato do Brasil e conta com uma vista gostosa para o estuário do porto. Tem peças em pedra, argila, madeira de alto padrão, mas também dá para garimpar lembrancinhas e até roupas de designeres locais
+        <img src="https://cdn.folhape.com.br/upload/dn_arquivo/2019/03/artesanato3-mat.jpg" alt="Centro de Artesanato de Pernambuco">
+         <p>O Centro de Artesanato de Pernambuco é um local imperdível para quem visita o Marco Zero, oferecendo uma variedade de peças artesanais e uma vista encantadora do estuário do porto.</p>
+         <img src="https://www.agoraviagens.com.br/wp-content/uploads/2024/01/Marco-Zero-de-Recife-visto-de-cima-1.jpg" alt="Vista do Marco Zero">
+         <p>A vista do Marco Zero é simplesmente deslumbrante, proporcionando aos visitantes uma experiência única e inesquecível.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Página sobre o Marco Zero de Recife,criado por Daiana Nunes
+    </p>
+</footer>
+
+</body>
+</html>
